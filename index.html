@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tronix Store | متجر رقمي</title>
+
+<style>
+body {
+  font-family: Tahoma;
+  margin: 0;
+  background: #0b0f2a;
+  color: #eee;
+}
+
+/* HEADER */
+.cover {
+  height: 220px;
+  background: url("Covre.jpg") center/cover;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+}
+
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-box img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #1c2859;
+}
+
+.profile-text h1 {
+  margin: 0;
+  color: #1c2859;
+}
+
+.profile-text p {
+  margin: 5px 0;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #eee;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #1c2859;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+  border-bottom: 1px solid #222;
+}
+
+h2 {
+  color: #1c2859;
+}
+
+/* PRODUCTS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: #141a3a;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product:hover {
+  background: #1c2859;
+  transform: scale(1.03);
+}
+
+.product img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.price {
+  display: block;
+  margin: 10px 0;
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+.buy {
+  background: #00d4ff;
+  color: #000;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="cover">
+    <div class="profile-box">
+      <img src="logo.jpg">
+      <div class="profile-text">
+        <h1>Tronix</h1>
+        <p>متجر رقمي لبيع الكتب والتصاميم</p>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#ebooks">📚 كتب</a>
+    <a href="#logos">🎨 شعارات</a>
+    <a href="#templates">📦 قوالب</a>
+    <a href="#magazines">🧾 مجلات</a>
+  </nav>
+</header>
+
+<!-- BOOKS -->
+<section id="ebooks">
+<h2>📚 الكتب الإلكترونية</h2>
+<div class="products">
+
+<div class="product">
+<img src="ebook1.jpg">
+<h3>تعلم التصميم</h3>
+<p>من الصفر إلى الاحتراف</p>
+<span class="price">5$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+<div class="product">
+<img src="ebook2.jpg">
+<h3>الربح من الانترنت</h3>
+<p>دليل عملي كامل</p>
+<span class="price">7$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+</div>
+</section>
+
+<!-- LOGOS -->
+<section id="logos">
+<h2>🎨 شعارات</h2>
+<div class="products">
+
+<div class="product">
+<img src="logo1.png">
+<h3>Logo احترافي</h3>
+<p>شعار جاهز عالي الجودة</p>
+<span class="price">10$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+<div class="product">
+<img src="logo2.png">
+<h3>Minimal Logo</h3>
+<p>تصميم بسيط وأنيق</p>
+<span class="price">8$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+</div>
+</section>
+
+<!-- TEMPLATES -->
+<section id="templates">
+<h2>📦 قوالب جاهزة</h2>
+<div class="products">
+
+<div class="product">
+<img src="template1.png">
+<h3>قالب CV</h3>
+<p>سيرة ذاتية احترافية</p>
+<span class="price">3$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+<div class="product">
+<img src="template2.png">
+<h3>قالب Instagram</h3>
+<p>بوستات جاهزة</p>
+<span class="price">4$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+</div>
+</section>
+
+<!-- MAGAZINES -->
+<section id="magazines">
+<h2>🧾 مجلات</h2>
+<div class="products">
+
+<div class="product">
+<img src="mag1.jpg">
+<h3>مجلة التقنية</h3>
+<p>أحدث أخبار التكنولوجيا</p>
+<span class="price">2$</span>
+<a href="#" class="buy">شراء</a>
+</div>
+
+</div>
+</section>
+
+</body>
+</html>
